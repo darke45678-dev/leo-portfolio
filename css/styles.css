@@ -499,7 +499,7 @@ body.cursor-clicking #cursor-outline {
 /* 3 Core Technical Pillars (Hero Bottom Bar) */
 .pillars-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
   padding-top: 2.5rem;
   border-top: 1px solid var(--border-subtle);
